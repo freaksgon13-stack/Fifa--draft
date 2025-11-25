@@ -1,0 +1,20 @@
+:root{--bg:#071029;--panel:rgba(255,255,255,0.03);--accent:#00aaff;--gold:#ffd54f}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:#e9f0f7;direction:rtl}
+.header{background:linear-gradient(90deg,var(--accent),#0055ff);padding:18px;text-align:center;font-weight:700;font-size:22px}
+.container{max-width:1200px;margin:18px auto;padding:12px}
+.controls{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}
+.controls select, .controls button{padding:10px 12px;border-radius:8px;border:none;background:var(--panel);color:#e9f0f7}
+.main-area{display:flex;gap:12px}
+.panel{width:300px;background:var(--panel);padding:12px;border-radius:8px}
+.draftArea{flex:1;display:flex;gap:12px;overflow:auto;padding:8px;background:rgba(255,255,255,0.02);border-radius:8px}
+.column{min-width:220px;background:rgba(255,255,255,0.02);padding:8px;border-radius:8px}
+.card{display:flex;gap:8px;align-items:center;padding:8px;margin:6px 0;background:rgba(0,0,0,0.45);border-radius:8px;cursor:pointer}
+.card img{width:64px;height:64px;border-radius:6px;object-fit:cover}
+.card .meta{flex:1}
+.ovr{font-weight:800;color:var(--gold)}
+.posLabel{text-align:center;font-weight:800;margin-bottom:6px}
+.packs{margin-top:14px}
+.pack-card{display:inline-block;padding:8px;margin:6px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(0,0,0,0.2));border-radius:8px}
+.footer{text-align:center;margin-top:12px;opacity:0.9}
+@media(max-width:900px){.main-area{flex-direction:column}.panel{width:100%}}
